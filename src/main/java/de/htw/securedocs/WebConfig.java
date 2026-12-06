@@ -17,6 +17,6 @@ public class WebConfig implements WebMvcConfigurer {
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/documents")
             .allowedOrigins(allowedOrigins)
-            .allowedMethods("GET");
+            .allowedMethods("GET", "POST");
     }
 }
